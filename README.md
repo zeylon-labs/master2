@@ -13,7 +13,7 @@ Cloud/
 │   ├── Schemas/        Schéma du middleware (SVG et PNG)
 │   ├── Sources/        Index et originaux disponibles localement
 │   └── Outils/         Générateur de la synthèse PDF et des données web
-├── TP/                 Emplacement des futurs TP Cloud
+├── TP/                 Énoncés et fiches de préparation des TD et TP Cloud
 └── lancer_atelier_cloud.bat
 ```
 
@@ -22,7 +22,7 @@ Cloud/
 - [Cours et organisation des sources](Cloud/Cours/README.md)
 - [Guide de révision, examen et TP](Cloud/Cours/Resumes/Guide_revision_Cloud_examen_TP.pdf)
 - [Atelier interactif](Cloud/Cours/Atelier/README.md)
-- [Futurs TP Cloud](Cloud/TP/README.md)
+- [TD et TP Cloud](Cloud/TP/README.md), dont le [TD 2 sur Google Cloud](Cloud/TP/TD_02_Google_Cloud/README.md)
 
 Sous Windows, double-cliquer sur [Cloud/lancer_atelier_cloud.bat](Cloud/lancer_atelier_cloud.bat). Le lanceur démarre le serveur en arrière-plan sur **http://127.0.0.1:8765/** et ouvre le navigateur. Un second lancement réutilise le serveur. Python 3.8 ou plus récent suffit, sans bibliothèque à installer. Le runtime Python de Codex est utilisé en secours s’il est présent.
 
