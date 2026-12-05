@@ -13,7 +13,7 @@ Les PDF et leurs sources Markdown sont dans `Resumes/`. Pour les actualiser apr�
 - [Sources](Sources/README.md) : inventaire des originaux locaux : support du professeur, notes personnelles et exports Plaud.
 - [Outils](Outils/) : générateur du guide PDF et des données de l’application.
 
-Les futurs TP officiels sont séparés dans [Cloud/TP](../TP/README.md). La rubrique TP de l’Atelier est un parcours de préparation, pas un TP officiel rendu.
+Les énoncés officiels des TD et TP sont accessibles depuis [Cloud/TP](../TP/README.md). La rubrique TP de l’Atelier sert à l’entraînement.
 
 Sous Windows, lancer `Cloud/lancer_atelier_cloud.bat`. Le serveur écoute uniquement sur localhost ; le même BAT avec `-Arreter` permet de l’arrêter.
 
